@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio d'équipe — Maintenance intelligente KUKA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="bg-blobs"><span class="blob blob-g1"></span><span class="blob blob-m1"></span><span class="blob blob-g2"></span><span class="blob blob-m2"></span></div>
+<header class="navbar" id="navbar"><div class="nav-inner">
+ <a href="#accueil" class="logo"><span class="logo-dot"></span>Portfolio <span class="logo-mauve">KUKA</span></a>
+ <nav class="nav-links" id="navLinks"><a href="#accueil">Accueil</a><a href="#binomes">Binômes &amp; projets</a></nav>
+ <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button></div></header>
+
+<section class="hero" id="accueil"><div class="hero-circles"><span class="h-circle hc1"></span><span class="h-circle hc2"></span><span class="h-circle hc3"></span><span class="h-circle hc4"></span><span class="h-ring hr1"></span><span class="h-ring hr2"></span></div>
+<div class="hero-content">
+ <span class="hero-badge">Maintenance et qualité prédictive · ENSIT 3 GE AII</span>
+ <h1>Portfolio d'équipe : <span class="grad-text">maintenance intelligente</span> des robots KUKA</h1>
+ <p class="hero-sub">Une équipe de 6 étudiants, trois binômes, trois robots KUKA. Cliquez sur un binôme pour découvrir son projet.</p>
+ <div class="hero-btns"><a href="#binomes" class="btn btn-green">Voir les binômes</a></div>
+ <div class="hero-stats"><div class="stat"><span class="stat-num" data-count="3">0</span><span class="stat-label">binômes</span></div><div class="stat"><span class="stat-num" data-count="6">0</span><span class="stat-label">modèles comparés (binôme 1)</span></div><div class="stat"><span class="stat-num" data-count="3">0</span><span class="stat-label">scénarios Health Index</span></div></div>
+</div></section>
+
+<section class="section section-tint" id="binomes">
+ <div class="section-head reveal"><span class="section-tag section-tag-mauve">Binômes &amp; projets</span><h2>Chaque binôme, <span class="grad-text-m">son projet</span></h2><p>Cliquez sur une carte : le projet du binôme s'affiche juste en dessous.</p></div>
+ <div class="binomes-grid"><article class="b-card b-card-active reveal" data-target="b1" tabindex="0" role="button">
+ <div class="orbit"><span class="orbit-ring"><i class="orbit-sat sat1"></i><i class="orbit-sat sat2"></i></span><img class="avatar" src="assets/souhaieb.jpg" alt="SE"></div><div class="orbit"><span class="orbit-ring"></span><div class="avatar avatar-init">SK</div></div>
+ <h3>KUKA LBR iiwa — dataset RoAD</h3><p class="b-names">Souhaieb El Amri &amp; Salsabil Khadhroui</p><p class="b-desc">Diagnostic d'anomalies et alerte précoce sur un bras collaboratif KUKA LBR iiwa.</p><ul class="b-points"><li>Fenêtres glissantes 5 / 10 / 20 s</li><li>SVM, arbre, Random Forest, Isolation Forest, PCA</li><li>Health Index + lissage EWMA</li></ul>
+ <span class="btn btn-green btn-sm b-open">Voir le projet →</span></article>
+<article class="b-card reveal" data-target="b2" tabindex="0" role="button">
+ <div class="orbit"><span class="orbit-ring"></span><div class="avatar avatar-init">HT</div></div><div class="orbit"><span class="orbit-ring"></span><div class="avatar avatar-init">RM</div></div>
+ <h3>KUKA KR16 — ORDA</h3><p class="b-names">Hadhemi Toiaiti &amp; Rym Manoubi</p><p class="b-desc">Étude FMDS et maintenance prédictive de l'articulation 3 d'un KUKA KR16 pendant un essai d'usure accélérée.</p><ul class="b-points"><li>Vibrations, courant et température sur 2 027 relevés</li><li>Détection d'anomalies et classification des états</li><li>AMDEC et criticité révisée</li></ul>
+ <span class="btn btn-green btn-sm b-open">Voir le projet →</span></article>
+<article class="b-card reveal" data-target="b3" tabindex="0" role="button">
+ <div class="orbit"><span class="orbit-ring"></span><img class="avatar" src="assets/mohammed_issoui.png" alt="Mohamed Issaoui"></div><div class="orbit"><span class="orbit-ring"></span><img class="avatar" src="assets/hamadi_zeidi.jpg" alt="Hamadi Zeidi"></div>
+ <h3>KUKA LWR4+ — charge dynamique</h3><p class="b-names">Mohammed Issoui &amp; Hamadi Zeidi</p><p class="b-desc">Détection des collisions, contacts et états libres avec analyse des signaux et maintenance préventive.</p><ul class="b-points"><li>Trois articulations, trois états</li><li>Random Forest et validation croisée</li><li>AMDEC, GMAO et recommandations</li></ul>
+ <span class="btn btn-green btn-sm b-open">Voir le projet →</span></article>
+</div>
+ <div class="proj-panels" id="projPanels"><div class="proj-panel active" id="panel-b1"><div class="proj-head"><div style="display:flex"><img class="avatar" src="assets/souhaieb.jpg" alt=""><div class="avatar avatar-init">SK</div></div><div><h3 class="grad-text">KUKA LBR iiwa — dataset RoAD</h3><p>Souhaieb El Amri &amp; Salsabil Khadhroui</p></div></div>
+<div class="projet-grid">
+ <div class="card"><h3 class="card-title"><span class="ico ico-g">i</span>Fiche du projet</h3>
+ <table class="info-table">
+  <tr><th>Robot</th><td>KUKA LBR iiwa (bras collaboratif)</td></tr>
+  <tr><th>Dataset</th><td>RoAD</td></tr>
+  <tr><th>Module</th><td>Maintenance et qualité prédictive — ENSIT 3 GE AII</td></tr>
+  <tr><th>Objectif</th><td>Diagnostic + alerte précoce (sans RUL) et indices FMDS</td></tr>
+  <tr><th>Outils</th><td>Python (scikit-learn), MATLAB</td></tr>
+ </table></div>
+ <div class="card"><h3 class="card-title"><span class="ico ico-m">⚙</span>Chaîne de traitement</h3>
+ <ol class="pipeline">
+  <li><span class="pipe-num">1</span><div><strong>Extraction de caractéristiques</strong><p>Fenêtres glissantes de 5, 10 et 20 s sur les capteurs (accéléromètre, gyroscope, quaternions, puissance).</p></div></li>
+  <li><span class="pipe-num">2</span><div><strong>Modèles</strong><p>Arbre de décision, Random Forest, SVM, Isolation Forest, PCA et cascade PCA + arbre.</p></div></li>
+  <li><span class="pipe-num">3</span><div><strong>Health Index</strong><p>Indice de santé lissé par EWMA, seuil d'alerte fixé à 1.</p></div></li>
+ </ol></div>
+</div>
+<h4 class="proj-sub">Ma contribution (Souhaieb&Salsabil)</h4>
+<div class="card contrib"><ul class="app-list">
+ <li><strong>Scripts Python</strong> : run_road_models, run_road_features, run_road_advanced.</li>
+ <li><strong>Fenêtrage</strong> des signaux à 5 / 10 / 20 s et extraction des caractéristiques.</li>
+ <li><strong>Modèles</strong> : SVM, arbre, Isolation Forest, PCA, Health Index.</li><li><strong>FMDS</strong> : estimation de Weibull (MLE, moindres carrés, moments), Kaplan-Meier, MTTF, MTBF, MTTR, disponibilité.</li>
+</ul></div>
+
+<h4 class="proj-sub">CV du binôme</h4>
+<div class="card">
+  <p style="margin-bottom:14px">Consultez les CV des deux membres :</p>
+  <div style="display:flex;gap:12px;flex-wrap:wrap">
+    <a class="btn btn-green" href="assets/CV_Souhaieb_Elamri.pdf" target="_blank" rel="noopener">CV — Souhaieb El Amri</a>
+    <a class="btn btn-mauve" href="assets/CV_Salsabil_Khadraoui.pdf" target="_blank" rel="noopener">CV — Salsabil Khadhroui</a>
+  </div>
+</div>
+
+<h4 class="proj-sub">Résultats : comparaison des modèles</h4>
+<div class="card"><div class="table-wrap"><table class="data-table"><thead><tr><th>Modèle</th><th>Exactitude</th><th>Rappel anomalie</th><th>Précision anomalie</th></tr></thead><tbody>
+<tr><td>Decision Tree</td><td>76,9 %</td><td>40,9 %</td><td>36,1 %</td></tr>
+<tr><td>Random Forest</td><td>89,6 %</td><td>49,4 %</td><td>85,6 %</td></tr>
+<tr><td>SVM</td><td>89,7 %</td><td>52,0 %</td><td>83,2 %</td></tr>
+<tr><td>Isolation Forest</td><td>87,6 %</td><td>41,7 %</td><td>77,3 %</td></tr>
+<tr><td>PCA</td><td>45,2 %</td><td><span class="pill pill-g">87,4 %</span></td><td><span class="pill pill-hot">22,6 %</span></td></tr>
+<tr><td>Cascade PCA + Tree</td><td>77,9 %</td><td>38,3 %</td><td>37,5 %</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:16px">Valeurs calculées à partir des matrices de confusion (3436 échantillons normaux, 733 anomalies). SVM et Random Forest sont les plus équilibrés ; la PCA détecte presque toutes les anomalies mais génère beaucoup de fausses alarmes.</p></div>
+<div class="fig-grid" style="margin-top:26px">
+ <figure class="card fig-card fig-wide"><img src="assets/confusion_matrices.png" alt="Matrices de confusion"><figcaption>Matrices de confusion des six approches.</figcaption></figure>
+ <figure class="card fig-card"><img src="assets/health_index_examples.png" alt="Health Index"><figcaption>Health Index et EWMA sur trois scénarios (collision, vitesse, poids), seuil = 1.</figcaption></figure>
+ <figure class="card fig-card"><img src="assets/importance_sensors.png" alt="Importance des capteurs"><figcaption>15 capteurs les plus informatifs (importance cumulée, Random Forest).</figcaption></figure>
+</div>
+<h4 class="proj-sub">Partie FMDS : fiabilité, maintenabilité, disponibilité</h4>
+<div class="card"><p class="note">Cette partie est faite sur des <strong>données simulées</strong> (loi de Weibull β = 2,5 ; η = 1500 h ; MTTF vrai = 1331 h), avec censure à 1200 h. Elle n'utilise pas les mesures RoAD : elle sert à valider la méthode d'estimation, puisque la vraie loi est connue.</p></div>
+<div class="kpi-grid" style="margin-top:16px">
+ <div class="kpi kpi-g"><span class="kpi-num">1270 h</span><span class="kpi-label">MTTF estimé (MLE)</span></div>
+ <div class="kpi kpi-m"><span class="kpi-num">6,06 h</span><span class="kpi-label">MTTR</span></div>
+ <div class="kpi kpi-g"><span class="kpi-num">1276 h</span><span class="kpi-label">MTBF</span></div>
+ <div class="kpi kpi-m"><span class="kpi-num">99,53 %</span><span class="kpi-label">Disponibilité</span></div>
+ <div class="kpi kpi-g"><span class="kpi-num">669 h</span><span class="kpi-label">B10 (10 % de pannes)</span></div>
+ <div class="kpi kpi-m"><span class="kpi-num">70,5 %</span><span class="kpi-label">R(1000 h)</span></div>
+</div>
+<div class="fig-grid">
+ <div class="card"><h3 class="card-title"><span class="ico ico-g">Σ</span>Estimateurs de Weibull</h3><div class="table-wrap"><table class="data-table" style="min-width:420px"><thead><tr><th>Estimateur</th><th>β</th><th>η (h)</th><th>MTTF (h)</th></tr></thead><tbody>
+ <tr><td>Vraie loi</td><td>2,50</td><td>1500</td><td>1331</td></tr>
+ <tr><td>MLE avec censure</td><td><span class="pill pill-g">2,98</span></td><td>1423</td><td>1270</td></tr>
+ <tr><td>Moindres carrés</td><td>3,46</td><td>1312</td><td>1180</td></tr>
+ <tr><td>Moments (ignore la censure)</td><td><span class="pill pill-hot">5,23</span></td><td>1131</td><td>1041</td></tr></tbody></table></div>
+ <p class="note" style="margin-top:14px">Le MLE, qui tient compte de la censure, est le plus proche de la vraie loi. La méthode des moments l'ignore et sous-estime fortement le MTTF.</p></div>
+ <div class="card"><h3 class="card-title"><span class="ico ico-m">%</span>Choix de la loi (AIC)</h3><div class="table-wrap"><table class="data-table" style="min-width:420px"><thead><tr><th>Loi</th><th>AIC</th><th>MTTF (h)</th></tr></thead><tbody>
+ <tr><td>Log-normale</td><td><span class="pill pill-g">1473,0</span></td><td>1467</td></tr>
+ <tr><td>Gamma</td><td>1474,4</td><td>1353</td></tr>
+ <tr><td>Weibull</td><td>1478,1</td><td>1270</td></tr>
+ <tr><td>Exponentielle</td><td><span class="pill pill-hot">1560,9</span></td><td>2340</td></tr></tbody></table></div>
+ <p class="note" style="margin-top:14px">Log-normale, gamma et Weibull sont proches ; l'exponentielle est nettement rejetée (taux de défaillance non constant).</p></div>
+</div>
+<div class="card" style="margin-top:26px"><h3 class="card-title"><span class="ico ico-g">±</span>Intervalles de confiance à 95 % et maintenabilité</h3><ul class="app-list">
+ <li><strong>β</strong> entre 2,55 et 3,53 (β &gt; 1 : défaillances par usure, taux croissant).</li>
+ <li><strong>η</strong> entre 1317 h et 1569 h ; <strong>MTTF</strong> entre 1176 h et 1392 h.</li>
+ <li><strong>Fiabilité</strong> : R(500 h) = 95,7 %, R(1000 h) = 70,5 %, R(1200 h) = 54,8 %.</li>
+ <li><strong>Maintenabilité</strong> : M(4 h) = 15,7 %, M(8 h) = 84,3 %, M(12 h) = 98,9 % ; taux de réparation µ = 0,165 /h.</li>
+</ul></div>
+<div class="fig-grid" style="margin-top:26px">
+ <figure class="card fig-card fig-wide"><img src="assets/fmds_courbes.png" alt="Courbes FMDS"><figcaption>Fiabilité R(t) (Kaplan-Meier, noyau, Weibull MLE), hasard cumulé H(t) et taux de défaillance λ(t). Données simulées.</figcaption></figure>
+ <figure class="card fig-card"><img src="assets/donnees_fmds.png" alt="Histogramme des temps de défaillance"><figcaption>Temps de défaillance simulés : la plupart des unités sont censurées à 1200 h.</figcaption></figure>
+ <figure class="card fig-card"><img src="assets/fmds_estimateurs.png" alt="Estimateurs de Weibull"><figcaption>R(t) selon MLE, moindres carrés et moments, comparés à Kaplan-Meier et à la vraie loi.</figcaption></figure>
+</div>
+<h4 class="proj-sub">Normes (ISO 55000 / AFNOR) et Lean Maintenance</h4>
+<div class="card">
+  <ul class="app-list">
+    <li><strong>Normes de gestion d'actifs (ISO 55000 &amp; AFNOR NF EN 13306)</strong> : elles encadrent le cycle de vie du robot industriel (KUKA LBR iiwa), la traçabilité des défaillances et le choix entre maintenance corrective, préventive systématique et conditionnelle/prédictive.</li>
+    <li><strong>Lean Maintenance (5S, TPM, RCM, Lean Six Sigma)</strong> : appliquée à une cellule robotisée, la <em>TPM</em> responsabilise les opérateurs sur la détection précoce des dérives, la <em>RCM</em> cible les capteurs critiques identifiés par Random Forest, et le <em>Lean Six Sigma</em> réduit les faux arrêts (faux positifs) pour optimiser la disponibilité (99,53 % sur la simulation FMDS).</li>
+  </ul>
+</div>
+
+<h4 class="proj-sub">Pronostic (PHM) et Management énergétique (ISO 50001)</h4>
+<div class="projet-grid">
+  <div class="card">
+    <h3 class="card-title"><span class="ico ico-g">PHM</span>Pronostic et RUL</h3>
+    <ul class="app-list">
+      <li><strong>Approches PHM</strong> : le pronostic repose soit sur des <em>modèles physiques</em> (lois d'usure mécanique), soit sur des <em>modèles data-driven</em> (suivi d'un Health Index jusqu'à un seuil de défaillance).</li>
+      <li><strong>Choix sur le dataset RoAD</strong> : les essais RoAD contiennent des anomalies ponctuelles (collisions, variation de vitesse/charge) et non une dégradation continue jusqu'à la panne. L'étude se concentre donc sur le <strong>diagnostic et l'alerte précoce</strong> (Health Index lissé par EWMA, seuil = 1), <strong>sans estimation de RUL</strong>.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3 class="card-title"><span class="ico ico-m">⚡</span>Management de l'énergie (ISO 50001)</h3>
+    <ul class="app-list">
+      <li><strong>Principe</strong> : la norme ISO 50001 repose sur la boucle PDCA et le suivi d'Indicateurs de Performance Énergétique (IPE).</li>
+      <li><strong>Lien avec KUKA LBR iiwa</strong> : le dataset RoAD intègre les mesures de <strong>puissance</strong> du bras robotisé. Une hausse anormale de puissance hors variation normale de charge ou de vitesse traduit des frottements ou contraintes excessives : la puissance constitue ainsi un <strong>IPE pertinent</strong> pour combiner performance énergétique et maintenance prédictive.</li>
+    </ul>
+  </div>
+</div>
+
+<h4 class="proj-sub">Conclusion et perspectives (Digital Twin)</h4>
+<div class="card highlight-card">
+  <p class="note" style="margin-bottom:12px"><strong>Synthèse :</strong> sur le dataset RoAD (KUKA LBR iiwa), les classifieurs <strong>SVM (89,7 %)</strong> et <strong>Random Forest (89,6 %)</strong> offrent le meilleur compromis entre détection des anomalies et maîtrise des fausses alarmes, complétés par un <strong>Health Index (EWMA)</strong> pour l'alerte précoce. En parallèle, la validation FMDS montre que l'estimateur du <strong>maximum de vraisemblance (MLE)</strong> est indispensable en présence de données censurées.</p>
+  <p class="note"><strong>Perspectives — Jumeau numérique (Digital Twin) :</strong> coupler les modèles de détection (SVM/RF) et l'indice de santé EWMA à un jumeau numérique du KUKA LBR iiwa afin de simuler de nouveaux scénarios de charge, de collision ou d'usure avant d'ajuster les seuils sur le robot réel.</p>
+</div>
+
+<h4 class="proj-sub">Annexes : glossaire et références (style IEEE)</h4>
+<div class="card">
+  <div class="table-wrap" style="margin-bottom:18px">
+    <table class="data-table" style="min-width:480px">
+      <thead><tr><th>Terme</th><th>Définition</th></tr></thead>
+      <tbody>
+        <tr><td>EWMA</td><td>Moyenne mobile exponentiellement pondérée (lissage du Health Index)</td></tr>
+        <tr><td>FMDS</td><td>Fiabilité, Maintenabilité, Disponibilité, Sécurité</td></tr>
+        <tr><td>MLE / MCO</td><td>Maximum de vraisemblance / Moindres carrés ordinaires (estimation Weibull)</td></tr>
+        <tr><td>MTBF / MTTR / MTTF</td><td>Temps moyen entre pannes / de réparation / avant première défaillance</td></tr>
+        <tr><td>PHM / RUL</td><td>Prognostics and Health Management / Durée de vie résiduelle</td></tr>
+        <tr><td>TPM / RCM</td><td>Total Productive Maintenance / Reliability-Centered Maintenance</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note" style="margin:6px 0">[1] NF EN 13306, <em>Maintenance – Terminologie de la maintenance</em>, AFNOR.</p>
+  <p class="note" style="margin:6px 0">[2] ISO 55000, <em>Gestion d'actifs – Aperçu général, principes et terminologie</em>.</p>
+  <p class="note" style="margin:6px 0">[3] ISO 50001, <em>Systèmes de management de l'énergie – Exigences et recommandations de mise en œuvre</em>.</p>
+  <p class="note" style="margin:6px 0">[4] F. Pedregosa et al., « Scikit-learn: machine learning in Python, » <em>J. Mach. Learn. Res.</em>, vol. 12, pp. 2825–2830, 2011.</p>
+  <p class="note" style="margin:6px 0">[5] F. Ben Hmida, <em>Estimation des indices FMDS</em>, support de cours, ENSIT, 2025.</p>
+  <p class="note" style="margin:6px 0">[6] Dataset RoAD (KUKA LBR iiwa) — <em>[à compléter avec la référence exacte utilisée dans votre rapport]</em>.</p>
+</div>
+<h4 class="proj-sub">Rapport complet du projet</h4>
+<div class="card">
+  <h3 class="card-title"><span class="ico ico-m">PDF</span>Rapport du projet — KUKA LBR iiwa (RoAD)</h3>
+  <p style="margin-bottom:12px">Consulter ou télécharger le rapport complet du binôme 1.</p>
+  <p style="margin-bottom:16px">
+    <a class="btn btn-green" href="assets/Projet pratique sur l’analyse FMDS et la maintenance prédictive .pdf" target="_blank" rel="noopener">Ouvrir le rapport PDF</a>
+  </p>
+  <iframe title="Rapport du projet — Binôme 1" src="assets/Projet pratique sur l’analyse FMDS et la maintenance prédictive .pdf" style="width:100%;height:720px;border:1px solid #e2e8e8;border-radius:12px"></iframe>
+</div>
+
+</div><div class="proj-panel" id="panel-b2"><div class="proj-head"><div style="display:flex"><div class="avatar avatar-init">HT</div><div class="avatar avatar-init">RM</div></div><div><h3 class="grad-text">KUKA KR16 — ORDA</h3><p>Hadhemi Toiaiti &amp; Rym Manoubi</p></div></div>
+<div class="projet-grid">
+ <div class="card"><h3 class="card-title"><span class="ico ico-g">i</span>Fiche du projet</h3>
+ <table class="info-table">
+  <tr><th>Robot</th><td>KUKA KR16 L6, articulation 3 (essai d'usure accélérée de 13 mois)</td></tr>
+  <tr><th>Dataset</th><td>ORDA, université de Sheffield (Moore &amp; Sawyer, 2025) : 2 045 relevés répartis sur 6 mois analysés</td></tr>
+  <tr><th>Module</th><td>Maintenance et qualité prédictive — ENSIT 3 GE AII</td></tr>
+  <tr><th>Objectif</th><td>Étude FMDS, détection d'anomalies et classification des états d'usure</td></tr>
+  <tr><th>Outils</th><td>Python (NumPy, SciPy, scikit-learn), Google Colab</td></tr>
+ </table></div>
+ <div class="card"><h3 class="card-title"><span class="ico ico-m">⚙</span>Chaîne de traitement</h3>
+ <ol class="pipeline">
+  <li><span class="pipe-num">1</span><div><strong>Acquisition et prétraitement</strong><p>Accélérations à 25 600 Hz rééchantillonnées à 10 240 Hz, courant à 1 000 Hz, température à 1 Hz. Retrait de la composante continue, suppression des doublons, filtre thermique (seuil 39,5 °C ou médiane − 3 °C).</p></div></li>
+  <li><span class="pipe-num">2</span><div><strong>Indicateurs de santé</strong><p>Valeur efficace, kurtosis, facteur de crête, part de haute fréquence (2–5 kHz) et valeur efficace du courant, à 10, 50 et 100 % de vitesse, pour l'articulation 3 et le témoin (articulation 2) : 30 indicateurs, plus 2 températures.</p></div></li>
+  <li><span class="pipe-num">3</span><div><strong>Détection d'anomalies</strong><p>Forêt d'isolement de 300 arbres, entraînée sur les 60 % premiers relevés sains. Seuil au premier centile, alarme après 3 dépassements consécutifs.</p></div></li>
+  <li><span class="pipe-num">4</span><div><strong>Classification des états</strong><p>SVM à noyau RBF, arbre de profondeur 5 et Random Forest (300 arbres), avec découpage chronologique 70 / 30 dans chaque état.</p></div></li>
+  <li><span class="pipe-num">5</span><div><strong>Tendances et témoin</strong><p>Régression mois par mois sur la température et le temps, correction de Bonferroni, comparaison systématique à l'articulation témoin.</p></div></li>
+ </ol></div>
+</div>
+
+<!-- COLLEZ ICI LE BLOC DES CV DU BINÔME 2 -->
+<h4 class="proj-sub">CV du binôme</h4>
+<div class="card">
+  <p style="margin-bottom:14px">Consultez les CV des deux membres :</p>
+  <div style="display:flex;gap:12px;flex-wrap:wrap">
+    <a class="btn btn-green" href="assets/CV hadhemi touati.pdf" target="_blank" rel="noopener">CV — Hadhemi Toiaiti</a>
+    <a class="btn btn-mauve" href="assets/CV_RIM_MANOUBI.pdf" target="_blank" rel="noopener">CV — Rym Manoubi</a>
+  </div>
+</div>
+
+<h4 class="proj-sub">Contexte et problématique</h4>
+<h4 class="proj-sub">Contexte et problématique</h4>
+<div class="card"><p class="note" style="margin-bottom:14px">Dans une cellule robotisée, une panne d'un seul robot immobilise souvent toute la chaîne de production. L'étude caractérise l'usure de l'articulation 3 d'un KUKA KR16 à partir de vibrations, de courant et de température, et répond à quatre questions :</p>
+<ul class="app-list">
+ <li><strong>Q1</strong> Quels indicateurs séparent le mieux l'état sain des états dégradés ?</li>
+ <li><strong>Q2</strong> Un détecteur appris sur les seules données saines signale-t-il la dégradation, et avec quelles fausses alertes ?</li>
+ <li><strong>Q3</strong> Les variations sont-elles propres à l'articulation 3, ou viennent-elles de l'environnement (articulation témoin) ?</li>
+ <li><strong>Q4</strong> Quelle stratégie de maintenance recommander, et sur quels critères ?</li>
+</ul></div>
+
+<h4 class="proj-sub">Contexte : stratégies de maintenance</h4>
+<div class="card"><div class="table-wrap"><table class="data-table" style="min-width:520px"><thead><tr><th>Stratégie</th><th>Déclencheur</th><th>Avantage</th><th>Limite</th></tr></thead><tbody>
+<tr><td>Corrective</td><td>Panne constatée</td><td>Aucun suivi nécessaire</td><td>Arrêts imprévus, dommages induits</td></tr>
+<tr><td>Préventive systématique</td><td>Âge ou nombre de cycles fixé</td><td>Planification simple</td><td>Remplace des pièces encore saines</td></tr>
+<tr><td>Conditionnelle</td><td>Seuil franchi par une mesure</td><td>Intervient selon l'état</td><td>Demande capteurs et seuil pertinent</td></tr>
+<tr><td>Prévisionnelle (prédictive)</td><td>Évolution prévue de la dégradation</td><td>Anticipe la date d'intervention</td><td>Demande modèles et données de dégradation</td></tr>
+</tbody></table></div><p class="note" style="margin-top:14px">Stratégies décrites dans le rapport (tableau 1.1). Références normatives en annexes.</p></div>
+
+<h4 class="proj-sub">Maintenance prédictive : techniques et outils</h4>
+<div class="card"><div class="table-wrap"><table class="data-table" style="min-width:560px"><thead><tr><th>Technique</th><th>Principe</th><th>Dans notre étude</th></tr></thead><tbody>
+<tr><td>Analyse vibratoire</td><td>Valeur efficace, kurtosis, facteur de crête, énergie haute fréquence</td><td><span class="pill pill-g">Oui</span> accéléromètres triaxiaux (articulations 2 et 3), à 10, 50 et 100 % de vitesse</td></tr>
+<tr><td>Analyse du courant moteur</td><td>Suivi de la valeur efficace du courant, à basse et haute vitesse</td><td><span class="pill pill-g">Oui</span> courant d'une phase (1 kHz) ; pas d'analyse spectrale (MCSA)</td></tr>
+<tr><td>Thermographie et température</td><td>Suivi de la température des paliers et de l'enceinte</td><td><span class="pill pill-m">Partiel</span> sondes RTD (1 Hz) ; pas de thermographie infrarouge</td></tr>
+<tr><td>Analyse d'enveloppe et kurtogramme</td><td>Démodulation des chocs aux fréquences de défaut (BPFO, BPFI)</td><td><span class="pill pill-hot">Non</span> demande les signaux bruts à 25 600 Hz ; perspective</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Outils : Python (NumPy, SciPy, scikit-learn) et Google Colab. MATLAB et TensorFlow ne sont pas utilisés : les modèles classiques suffisent pour les données disponibles.</p></div>
+
+<h4 class="proj-sub">Dataset : capteurs et relevés</h4>
+<div class="card"><h3 class="card-title"><span class="ico ico-g">▦</span>Instrumentation du KR16</h3><div class="table-wrap"><table class="data-table"><thead><tr><th>Capteur</th><th>Emplacement</th><th>Fréquence</th></tr></thead><tbody>
+<tr><td>Accéléromètre triaxial</td><td>Articulations 2 et 3</td><td>25 600 Hz (10 240 Hz pour les 228 premiers relevés)</td></tr>
+<tr><td>Capteur de courant (une phase)</td><td>Articulations 2, 3 (et 6 pour le déclenchement)</td><td>1 000 Hz</td></tr>
+<tr><td>Sonde de température RTD</td><td>Articulations 2 et 3, paroi de l'enceinte</td><td>1 Hz</td></tr>
+</tbody></table></div></div>
+
+<div class="card" style="margin-top:20px"><h3 class="card-title"><span class="ico ico-m">#</span>Relevés par mois et filtre thermique</h3><div class="table-wrap"><table class="data-table"><thead><tr><th>Mois</th><th>Relevés</th><th>Heures écoulées</th><th>T articulation 3, médiane (°C)</th><th>Seuil (°C)</th><th>Conservés</th></tr></thead><tbody>
+<tr><td>Octobre 2022</td><td>228</td><td>0 – 285</td><td>64,8</td><td>39,5</td><td>227</td></tr>
+<tr><td>Janvier 2023</td><td>583</td><td>1 905 – 2 648</td><td>64,7</td><td>39,5</td><td>572</td></tr>
+<tr><td>Mars 2023</td><td>419</td><td>3 321 – 4 063</td><td>68,0</td><td>39,5</td><td>417</td></tr>
+<tr><td>Avril 2023</td><td>559</td><td>4 064 – 4 783</td><td>65,5</td><td>39,5</td><td>555</td></tr>
+<tr><td>Juillet 2023</td><td>160</td><td>6 247 – 6 989</td><td>38,9</td><td>35,9</td><td>160</td></tr>
+<tr><td>Octobre 2023</td><td>96</td><td>8 457 – 9 200</td><td>38,3</td><td>35,3</td><td>96</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>2 045</strong></td><td></td><td></td><td></td><td><strong>2 027</strong></td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Les doublons sont supprimés. Le filtre thermique écarte 18 relevés, presque tous faits juste après un refroidissement. Le seuil de 39,5 °C ne convient qu'aux mois où le robot tourne autour de 65 °C : pour juillet et octobre 2023, on applique le plus bas de 39,5 °C et de la médiane mensuelle − 3 °C.</p></div>
+
+<div class="card" style="margin-top:20px"><h3 class="card-title"><span class="ico ico-g">◔</span>États et étiquettes (événements de l'essai)</h3><div class="table-wrap"><table class="data-table"><thead><tr><th>État (README)</th><th>Fin de l'état (h)</th><th>Relevés conservés</th><th>Part</th></tr></thead><tbody>
+<tr><td>Sain</td><td>2 355,5</td><td>562</td><td>27,7 %</td></tr>
+<tr><td>Fuite d'huile</td><td>4 535,8</td><td>953</td><td>47,0 %</td></tr>
+<tr><td>Huile partiellement vidangée</td><td>4 628,3</td><td>56</td><td>2,8 %</td></tr>
+<tr><td>Huile entièrement vidangée</td><td>4 676,5</td><td>35</td><td>1,7 %</td></tr>
+<tr><td>Choc</td><td>fin de l'essai</td><td>421</td><td>20,8 %</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Le départ de l'essai est le 13 octobre 2022 à 16 h 44 (heure de Londres). Les états « vidange » comptent peu de relevés : leurs résultats sont moins stables.</p></div>
+
+<div class="kpi-grid" style="margin-top:22px">
+ <div class="kpi kpi-g"><span class="kpi-num">2 027</span><span class="kpi-label">relevés retenus (sur 2 045)</span></div>
+ <div class="kpi kpi-m"><span class="kpi-num">+1,7 h</span><span class="kpi-label">première alerte, articulation 3, vs README</span></div>
+ <div class="kpi kpi-g"><span class="kpi-num">0</span><span class="kpi-label">fausse alerte (réglage de référence)</span></div>
+ <div class="kpi kpi-m"><span class="kpi-num">0,89–0,97</span><span class="kpi-label">exactitude équilibrée, articulation 3</span></div>
+ <div class="kpi kpi-g"><span class="kpi-num">0,62–0,66</span><span class="kpi-label">exactitude équilibrée, témoin</span></div>
+ <div class="kpi kpi-m"><span class="kpi-num">210</span><span class="kpi-label">criticité révisée, fuite d'huile</span></div>
+</div>
+
+<h4 class="proj-sub">Résultat 1 : évolution des indicateurs au fil de l'essai</h4>
+<div class="card"><div class="table-wrap"><table class="data-table"><thead><tr><th>État</th><th>T (°C)</th><th>I art. 3, 10 %</th><th>I art. 3, 100 %</th><th>I témoin, 100 %</th><th>Acc. art. 3</th><th>Acc. témoin</th></tr></thead><tbody>
+<tr><td>Sain</td><td>64,7</td><td>0,540</td><td>0,879</td><td>2,755</td><td>1,59</td><td>1,29</td></tr>
+<tr><td>Fuite d'huile</td><td>66,3</td><td><span class="pill pill-hot">0,691</span></td><td>0,899</td><td>2,733</td><td>2,26</td><td>1,87</td></tr>
+<tr><td>Partiellement vidangée</td><td>59,8</td><td>0,678</td><td>0,894</td><td>2,762</td><td>3,19</td><td>2,21</td></tr>
+<tr><td>Entièrement vidangée</td><td>47,0</td><td>0,592</td><td><span class="pill pill-g">0,786</span></td><td>2,853</td><td>3,41</td><td>2,14</td></tr>
+<tr><td>Choc</td><td>39,6</td><td>0,429</td><td>0,719</td><td>2,835</td><td>3,18</td><td>2,56</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Médianes par état. T : température de l'articulation 3 ; I : courant efficace ; Acc. : accélération efficace (m/s²), à 100 % de vitesse sauf indication. Relevés chauds uniquement. L'accélération de l'articulation 3 passe de 1,59 à 2,26 m/s² pendant la fuite, puis à environ 3,2 m/s² après la vidange partielle. Celle du témoin augmente aussi : la dérive est donc commune aux deux articulations. Le courant à basse vitesse de l'articulation 3 augmente de +28 % pendant la fuite, alors que le courant du témoin reste à ±4 % de sa valeur saine.</p></div>
+<div class="fig-grid" style="margin-top:26px">
+ <figure class="card fig-card fig-wide"><img src="assets/evolution_indicateurs_kr16.png" alt="Évolution des indicateurs au fil de l'essai KR16"><figcaption>Évolution, au fil de l'essai, de l'accélération efficace, de la part d'énergie haute fréquence, du courant efficace (à 100 % de vitesse) et de la température de l'articulation 3. Points gris : relevés écartés par le filtre thermique ; tirets : événements du README.</figcaption></figure>
+</div>
+
+<h4 class="proj-sub">Résultat 2 : début de la fuite d'huile (redémarrage du 19 janvier 2023)</h4>
+<div class="card"><div class="table-wrap"><table class="data-table" style="min-width:460px"><thead><tr><th>Grandeur (médiane)</th><th>Avant</th><th>Après</th><th>Variation</th></tr></thead><tbody>
+<tr><td>Accélération efficace, art. 3, 100 % (m/s²)</td><td>1,61</td><td>1,77</td><td><span class="pill pill-hot">+9,7 %</span></td></tr>
+<tr><td>Courant efficace, art. 3, 10 % (A)</td><td>0,559</td><td>0,583</td><td><span class="pill pill-hot">+4,3 %</span></td></tr>
+<tr><td>Courant efficace, art. 3, 100 % (A)</td><td>0,898</td><td>0,900</td><td>+0,2 %</td></tr>
+<tr><td>Accélération efficace, témoin, 100 % (m/s²)</td><td>1,31</td><td>1,33</td><td>+1,4 %</td></tr>
+<tr><td>Température art. 3 (°C)</td><td>65,9</td><td>65,5</td><td>−0,6 %</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Le README place le début de la fuite à 2 355 h. Un refroidissement à 2 345 h écarte ensuite les relevés chauds jusqu'au redémarrage, vers 2 357 h. On compare 118 relevés chauds (2 200 à 2 345 h) et 60 relevés chauds (2 357 à 2 430 h). Le saut est propre à l'articulation 3 : il ne s'explique ni par la température, ni par le témoin.</p></div>
+
+<h4 class="proj-sub">Résultat 3 : pouvoir de séparation des indicateurs</h4>
+<div class="fig-grid">
+ <figure class="card fig-card"><img src="assets/separation_indicateurs_kr16.png" alt="Pouvoir de séparation des indicateurs"><figcaption>Pouvoir de séparation S de chaque indicateur entre l'état sain et les états anormaux. Bleu : articulation 3 (j3) ; gris : témoin (j2).</figcaption></figure>
+ <div class="card"><h3 class="card-title"><span class="ico ico-m">S</span>Lecture</h3><ul class="app-list">
+  <li>Médiane de S, <strong>accélérations</strong> : 0,87 pour l'articulation 3, <strong>0,89 pour le témoin</strong>. Elles ne sont donc pas spécifiques.</li>
+  <li>Médiane de S, <strong>courant</strong> : 0,30 pour l'articulation 3, contre 0,07 pour le témoin. Il est plus spécifique, mais sépare moins bien.</li>
+  <li>Le classement ne tient pas compte de l'ordre dans le temps des états.</li>
+ </ul></div>
+</div>
+
+<h4 class="proj-sub">Résultat 4 : détection d'anomalies (forêt d'isolement)</h4>
+<div class="card"><h3 class="card-title"><span class="ico ico-g">!</span>Réglage de référence : premier centile, 3 alertes consécutives, graine 0</h3><div class="table-wrap"><table class="data-table" style="min-width:420px"><thead><tr><th>Grandeur</th><th>Articulation 3</th><th>Témoin</th></tr></thead><tbody>
+<tr><td>Relevés d'apprentissage (sains)</td><td>337</td><td>337</td></tr>
+<tr><td>Première alerte (h)</td><td><span class="pill pill-g">2 357,2</span></td><td>2 140,9</td></tr>
+<tr><td>Écart avec le début de fuite du README (h)</td><td>+1,7</td><td><span class="pill pill-hot">−214,6</span></td></tr>
+<tr><td>Fausses alertes sur les relevés sains de test</td><td><span class="pill pill-g">0</span></td><td><span class="pill pill-hot">10</span></td></tr>
+<tr><td>Relevés sains de test signalés individuellement</td><td>5,8 %</td><td>16,4 %</td></tr>
+<tr><td>Relevés signalés, fuite d'huile</td><td>99,2 %</td><td>90,2 %</td></tr>
+<tr><td>Relevés signalés, vidange et choc</td><td>100,0 %</td><td>100,0 %</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Le détecteur est appris sur les 60 % premiers relevés sains (337 relevés, octobre 2022 et début de janvier 2023). Il est évalué sur les relevés sains non utilisés pour l'apprentissage.</p></div>
+<div class="fig-grid" style="margin-top:26px">
+ <figure class="card fig-card fig-wide"><img src="assets/score_anomalies_kr16.png" alt="Score d'anomalie par relevé"><figcaption>Score d'anomalie de chaque relevé (articulation 3 en haut, témoin en bas). Tirets horizontaux : seuil ; trait vert : première alerte ; tirets rouges : événements du README.</figcaption></figure>
+</div>
+
+<h4 class="proj-sub">Sensibilité au réglage et à la graine</h4>
+<div class="card"><div class="table-wrap"><table class="data-table"><thead><tr><th>Centile (%)</th><th>Alertes consécutives</th><th>Art. 3 : 1re alerte (h)</th><th>Art. 3 : fausses alertes</th><th>Témoin : 1re alerte (h)</th><th>Témoin : fausses alertes</th></tr></thead><tbody>
+<tr><td>0,5</td><td>3</td><td>2 357,2</td><td>0</td><td>2 186,5</td><td>1</td></tr>
+<tr><td>1</td><td>1</td><td>2 176,7</td><td><span class="pill pill-hot">13</span></td><td>2 073,6</td><td>37</td></tr>
+<tr><td>1</td><td>3</td><td>2 357,2</td><td>0</td><td>2 140,9</td><td>10</td></tr>
+<tr><td>1</td><td>5</td><td>2 359,6</td><td>0</td><td>2 143,4</td><td>2</td></tr>
+<tr><td>2</td><td>3</td><td>2 174,2</td><td><span class="pill pill-hot">84</span></td><td>2 140,9</td><td>23</td></tr>
+<tr><td>5</td><td>3</td><td>2 140,9</td><td><span class="pill pill-hot">149</span></td><td>2 047,7</td><td>49</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Limite du README : 2 355,5 h. Sur huit graines, la première alerte de l'articulation 3 tombe à 2 357 h sans fausse alerte pour 4 graines, et entre 2 175 h et 2 238 h avec 1 à 6 fausses alertes pour les 4 autres. Des réglages plus souples la placent 120 à 215 h trop tôt. La détection est donc <strong>compatible</strong> avec le début de la fuite, mais pas <strong>robuste</strong> à tous les réglages.</p></div>
+
+<h4 class="proj-sub">Résultat 5 : classification des cinq états</h4>
+<div class="card"><div class="table-wrap"><table class="data-table" style="min-width:460px"><thead><tr><th>Classifieur</th><th>Art. 3 : exactitude équilibrée</th><th>Art. 3 : F1 macro</th><th>Témoin : exactitude équilibrée</th><th>Témoin : F1 macro</th></tr></thead><tbody>
+<tr><td>SVM (RBF)</td><td><span class="pill pill-g">0,945</span></td><td><span class="pill pill-g">0,959</span></td><td>0,626</td><td>0,607</td></tr>
+<tr><td>Arbre de décision</td><td>0,886</td><td>0,768</td><td>0,664</td><td>0,660</td></tr>
+<tr><td>Random Forest</td><td><span class="pill pill-g">0,973</span></td><td>0,881</td><td>0,617</td><td>0,622</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Découpage 70 / 30 chronologique dans chaque état ; 17 relevés de test pour l'état « partiellement vidangée » et 11 pour « entièrement vidangée ». Le témoin donne le niveau atteint en reconnaissant seulement la période de mesure. L'écart entre les deux traduit l'information propre à l'articulation 3. Le F1 macro plus faible de l'arbre reflète la fragilité des classes à effectif réduit.</p></div>
+
+<h4 class="proj-sub">Résultat 6 : effet de la vidange (blocs de 10 h)</h4>
+<div class="card"><div class="table-wrap"><table class="data-table" style="min-width:420px"><thead><tr><th>Début du bloc (h)</th><th>Relevés</th><th>T art. 3 (°C)</th><th>Courant 100 % (A)</th><th>Accél. efficace (m/s²)</th></tr></thead><tbody>
+<tr><td>4 490</td><td>8</td><td>66,1</td><td>0,89</td><td>2,70</td></tr>
+<tr><td>4 560</td><td>8</td><td>49,1</td><td>0,85</td><td>2,96</td></tr>
+<tr><td>4 600</td><td>8</td><td>68,4</td><td>0,92</td><td>3,22</td></tr>
+<tr><td>4 630</td><td>8</td><td>48,4</td><td>0,79</td><td>3,41</td></tr>
+<tr><td>4 680</td><td>16</td><td>45,4</td><td>0,78</td><td>3,42</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Limites du README : 4 535,8 h, 4 628,3 h et 4 676,5 h. L'accélération augmente dès le début de la vidange partielle, alors que le courant et la température ne chutent que vers 4 620–4 630 h. Le bloc à 4 560 h suit un redémarrage après un refroidissement, d'où sa température plus basse. Le tableau 5.1 du rapport n'avait pas prévu ce comportement : une explication plausible (non vérifiée) est la disparition des pertes visqueuses sans huile.</p></div>
+
+<h4 class="proj-sub">Résultat 7 : tendances à l'intérieur de chaque mois</h4>
+<div class="card"><div class="table-wrap"><table class="data-table" style="min-width:460px"><thead><tr><th>Mois</th><th>Art. 3 : signif.</th><th>Art. 3 : pente</th><th>Témoin : signif.</th><th>Témoin : pente</th></tr></thead><tbody>
+<tr><td>Octobre 2022</td><td>8 / 15</td><td>0,42</td><td>8 / 15</td><td>0,45</td></tr>
+<tr><td>Janvier 2023</td><td>14 / 15</td><td>0,87</td><td>11 / 15</td><td>0,53</td></tr>
+<tr><td>Mars 2023</td><td>10 / 15</td><td>0,23</td><td>12 / 15</td><td>1,32</td></tr>
+<tr><td>Avril 2023</td><td>10 / 15</td><td>0,36</td><td>10 / 15</td><td>0,39</td></tr>
+<tr><td>Juillet 2023</td><td>6 / 15</td><td>0,11</td><td>8 / 15</td><td>0,46</td></tr>
+<tr><td>Octobre 2023</td><td>9 / 15</td><td>0,23</td><td>9 / 15</td><td>1,22</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Signif. : tendances significatives sur 15 indicateurs ; pente : médiane en valeur absolue (%/100 h). Régression température compensée, correction de Bonferroni sur 15 indicateurs par articulation. Avec plusieurs centaines de relevés par mois, la plupart des tendances sont significatives pour les deux articulations : ce test ne distingue donc pas l'articulation 3 du témoin. Seule la comparaison des amplitudes est informative, et elle varie d'un mois à l'autre.</p></div>
+
+<h4 class="proj-sub">Détection de pannes et classification (données synthétiques)</h4>
+<div class="card"><p class="note" style="margin-bottom:12px"><strong>Cette partie n'utilise pas les mesures du KR16.</strong> Elle compare six approches sur le dataset synthétique public (Kaggle, sdeogade), pour détecter les jours de panne à partir de 8 capteurs (températures, vibrations, pression d'huile, charge, vitesse, puissance). Découpage chronologique : 70 % des dates pour l'apprentissage, 30 % pour le test (65 800 lignes, 9,8 % de pannes).</p>
+<div class="table-wrap"><table class="data-table" style="min-width:560px"><thead><tr><th>Approche</th><th>Rappel (pannes détectées)</th><th>Précision</th><th>Exactitude</th><th>Fausses alarmes</th></tr></thead><tbody>
+<tr><td>Arbre de décision</td><td><span class="pill pill-g">99,2 %</span></td><td>13,2 %</td><td>36,0 %</td><td><span class="pill pill-hot">42 038</span></td></tr>
+<tr><td>Random Forest</td><td>66,5 %</td><td>14,5 %</td><td>58,1 %</td><td>25 391</td></tr>
+<tr><td>SVM (RBF)</td><td>86,3 %</td><td>13,4 %</td><td>44,2 %</td><td>35 852</td></tr>
+<tr><td>Isolation Forest</td><td><span class="pill pill-hot">1,9 %</span></td><td>12,2 %</td><td>89,0 %</td><td>878</td></tr>
+<tr><td>PCA (erreur de reconstruction)</td><td><span class="pill pill-hot">1,3 %</span></td><td>10,3 %</td><td>89,2 %</td><td>718</td></tr>
+<tr><td>Cascade PCA + arbre</td><td><span class="pill pill-hot">1,3 %</span></td><td><span class="pill pill-g">17,8 %</span></td><td><span class="pill pill-g">89,7 %</span></td><td>378</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Les approches supervisées détectent presque toutes les pannes, mais au prix de très nombreuses fausses alarmes. Les approches non supervisées (entraînées sur les seuls jours normaux) ratent presque toutes les pannes : leur exactitude élevée vient de la majorité de jours normaux. <strong>Conclusion : dans ce jeu, les capteurs contiennent peu d'information sur les pannes.</strong></p></div>
+<div class="fig-grid" style="margin-top:26px">
+ <figure class="card fig-card fig-wide"><img src="assets/confusion_matrices_kaggle.png" alt="Matrices de confusion, dataset synthétique"><figcaption>Matrices de confusion des six approches, jeu de test chronologique. Données synthétiques.</figcaption></figure>
+ <figure class="card fig-card"><img src="assets/health_index_kaggle.png" alt="Health Index, dataset synthétique"><figcaption>Indicateur de santé (score d'Isolation Forest normalisé, seuil = 1) et lissage EWMA, pour trois machines. Les zones orangées marquent les jours étiquetés en panne : le HI reste proche de 0,7 et ne dépasse le seuil que par pics.</figcaption></figure>
+ <figure class="card fig-card"><img src="assets/importance_capteurs_kaggle.png" alt="Importance des capteurs, dataset synthétique"><figcaption>Importance des capteurs (Random Forest) pour la détection des pannes. Données synthétiques.</figcaption></figure>
+</div>
+
+<h4 class="proj-sub">Partie FMDS : fiabilité et maintenabilité (données synthétiques)</h4>
+<div class="card"><p class="note" style="margin-bottom:12px"><strong>Cette partie n'utilise pas les mesures du KR16.</strong> Elle applique la même méthode FMDS à un dataset <strong>synthétique</strong> public (Kaggle, sdeogade) : 10 machines industrielles suivies pendant 1 095 jours, 20 pièces par machine et par jour. Elle sert à illustrer l'estimation, pas à caractériser le robot.</p>
+<ul class="app-list">
+ <li><strong>Panne</strong> : épisode de jours consécutifs avec <code>breakdown_flag</code> = 1 (1 825 épisodes complets).</li>
+ <li><strong>Temps de bon fonctionnement</strong> : nombre de jours entre la fin d'une réparation et la panne suivante.</li>
+ <li><strong>Durée de réparation</strong> : longueur de l'épisode, approximation faute de durée réelle dans le fichier. Les 10 épisodes encore en cours à la fin des données sont exclus.</li>
+</ul></div>
+<div class="card" style="margin-top:16px;border-left:4px solid #c9891a"><p class="note"><strong>Limite importante.</strong> Les épisodes reviennent très régulièrement : environ 2 jours de fonctionnement, puis environ 4 jours de réparation. Cela donne une disponibilité d'environ 33 %, ce qui n'est pas réaliste pour une machine réelle. Les valeurs ci-dessous décrivent le jeu de données, pas une machine industrielle.</p></div>
+<div class="kpi-grid" style="margin-top:16px">
+ <div class="kpi kpi-g"><span class="kpi-num">1,96 j</span><span class="kpi-label">MTBF (temps moyen de bon fonctionnement)</span></div>
+ <div class="kpi kpi-m"><span class="kpi-num">4,03 j</span><span class="kpi-label">MTTR (durée moyenne de réparation)</span></div>
+ <div class="kpi kpi-g"><span class="kpi-num">32,7 %</span><span class="kpi-label">Disponibilité intrinsèque</span></div>
+ <div class="kpi kpi-m"><span class="kpi-num">β = 3,80</span><span class="kpi-label">forme Weibull (usure marquée)</span></div>
+ <div class="kpi kpi-g"><span class="kpi-num">8,5 %</span><span class="kpi-label">R(2 j) empirique (Kaplan-Meier)</span></div>
+ <div class="kpi kpi-m"><span class="kpi-num">1,19 j</span><span class="kpi-label">B10 (10 % de pannes)</span></div>
+</div>
+<div class="card" style="margin-top:16px"><h3 class="card-title"><span class="ico ico-g">Σ</span>Choix de la loi (AIC, plus faible = meilleur)</h3><div class="table-wrap"><table class="data-table" style="min-width:460px"><thead><tr><th>Loi</th><th>Paramètres</th><th>AIC</th><th>MTTF (j)</th></tr></thead><tbody>
+<tr><td><span class="pill pill-g">Weibull</span></td><td>β = 3,80 ; η = 2,15 j</td><td><span class="pill pill-g">2 884</span></td><td>1,94</td></tr>
+<tr><td>Log-normale</td><td>μ = 0,635 ; σ = 0,284</td><td>2 906</td><td>1,96</td></tr>
+<tr><td>Exponentielle</td><td>λ = 0,511 /j</td><td><span class="pill pill-hot">6 105</span></td><td>1,96</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Weibull est retenue. L'exponentielle est nettement rejetée : son taux de défaillance constant ne correspond pas à des pannes qui deviennent plus probables avec le temps (β &gt; 1).</p></div>
+<div class="card" style="margin-top:16px"><h3 class="card-title"><span class="ico ico-m">M</span>Maintenabilité</h3><div class="table-wrap"><table class="data-table" style="min-width:420px"><thead><tr><th>Durée τ</th><th>1 j</th><th>2 j</th><th>3 j</th><th>4 j</th><th>5 j</th></tr></thead><tbody>
+<tr><td>M(τ) : réparation terminée avant τ</td><td>11,4 %</td><td>20,1 %</td><td>29,6 %</td><td>36,3 %</td><td>100 %</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Plus de 63 % des épisodes durent 5 jours, valeur maximale du jeu : c'est pourquoi M(5 j) vaut 100 %. Cette concentration est une caractéristique du fichier, qu'il faudrait confirmer avec des durées réelles d'intervention.</p></div>
+<div class="fig-grid" style="margin-top:26px">
+ <figure class="card fig-card"><img src="assets/fmds_fiabilite_synthetique.png" alt="Fiabilité R(t) du dataset synthétique"><figcaption>Fiabilité R(t) : empirique, Weibull retenue et exponentielle rejetée. Les durées étant entières, le modèle continu surestime R(2 j) (46,5 % contre 8,5 % empirique). Données synthétiques.</figcaption></figure>
+ <figure class="card fig-card"><img src="assets/fmds_taux_defaillance_synthetique.png" alt="Taux de défaillance du dataset synthétique"><figcaption>Taux de défaillance λ(t) : croissant avec le temps selon Weibull (β &gt; 1), constant selon l'exponentielle.</figcaption></figure>
+ <figure class="card fig-card fig-wide"><img src="assets/fmds_maintenabilite_synthetique.png" alt="Maintenabilité du dataset synthétique"><figcaption>Maintenabilité M(t) et distribution des durées de réparation. Données synthétiques.</figcaption></figure>
+</div>
+
+<h4 class="proj-sub">Estimateurs non paramétriques et comparaison MCO / MV (données synthétiques)</h4>
+<div class="card"><p class="note" style="margin-bottom:12px">Méthodes du cours FMDS : Kaplan-Meier avec intervalle de confiance à 95 % (formule de Greenwood), Nelson-Aalen pour le hasard cumulé, Fleming-Harrington, lissage par noyau du taux de hasard, et comparaison de Weibull par moindres carrés ordinaires (MCO) et par maximum de vraisemblance (MV). Données synthétiques, comme ci-dessus.</p>
+<div class="table-wrap"><table class="data-table" style="min-width:520px"><thead><tr><th>t (jours)</th><th>R(t) Kaplan-Meier</th><th>IC 95 %</th><th>H(t) Nelson-Aalen</th><th>S(t) Fleming-Harrington</th></tr></thead><tbody>
+<tr><td>1</td><td>86,2 %</td><td>[84,6 ; 87,8]</td><td>0,138</td><td>0,871</td></tr>
+<tr><td>2</td><td>8,5 %</td><td>[7,2 ; 9,8]</td><td>1,040</td><td>0,354</td></tr>
+<tr><td>3</td><td>1,0 %</td><td>[0,6 ; 1,5]</td><td>1,917</td><td>0,147</td></tr>
+</tbody></table></div>
+<div class="table-wrap" style="margin-top:14px"><table class="data-table" style="min-width:460px"><thead><tr><th>Estimateur de Weibull</th><th>β</th><th>η (j)</th><th>R(2 j)</th></tr></thead><tbody>
+<tr><td>Maximum de vraisemblance (MV)</td><td><span class="pill pill-g">3,80</span></td><td>2,15</td><td>46,5 %</td></tr>
+<tr><td>Moindres carrés ordinaires (MCO)</td><td>2,84</td><td>1,77</td><td>24,4 %</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px"><strong>Lecture.</strong> Les durées étant des nombres entiers de jours, Kaplan-Meier chute fortement entre 1 et 2 jours : R(2 j) = 8,5 %, alors que la Weibull ajustée en continu donne 46,5 %. Le modèle surestime donc la fiabilité à deux jours. Le MCO n'utilise que 4 points de Kaplan-Meier (0 &lt; R &lt; 1), ce qui le rend moins fiable que le MV. Le lissage par noyau (gaussien, largeur 1 à 1,5 jour) donne des taux de hasard faibles après 2 jours, faute d'observations à ces durées.</p></div>
+<div class="fig-grid" style="margin-top:26px">
+ <figure class="card fig-card fig-wide"><img src="assets/fmds_km_na_kaggle.png" alt="Kaplan-Meier, IC 95 %, Fleming-Harrington et Nelson-Aalen"><figcaption>Kaplan-Meier avec IC 95 % et Fleming-Harrington (gauche) ; hasard cumulé de Nelson-Aalen comparé à la Weibull MV (droite). Données synthétiques.</figcaption></figure>
+ <figure class="card fig-card fig-wide"><img src="assets/fmds_mco_mv_noyau_kaggle.png" alt="MCO contre MV et lissage par noyau"><figcaption>Weibull par MCO (linéarisation de Kaplan-Meier) et par MV ; taux de hasard lissé par noyau. Données synthétiques.</figcaption></figure>
+</div>
+
+<h4 class="proj-sub">Étude AMDEC et criticité</h4>
+<div class="card"><h3 class="card-title"><span class="ico ico-g">C</span>AMDEC proposée pour l'articulation 3 (C = G × O × D)</h3><div class="table-wrap"><table class="data-table" style="min-width:560px"><thead><tr><th>Élément</th><th>Mode de défaillance</th><th>G</th><th>O</th><th>D</th><th>C</th><th>Action</th></tr></thead><tbody>
+<tr><td>Réducteur</td><td>Usure des dentures ou des galets</td><td>8</td><td>6</td><td>5</td><td><span class="pill pill-hot">240</span></td><td>Surveillance continue ; remplacement conditionnel</td></tr>
+<tr><td>Transmission</td><td>Frottement et jeu croissants</td><td>6</td><td>6</td><td>6</td><td><span class="pill pill-hot">216</span></td><td>Suivi de tendance du courant</td></tr>
+<tr><td>Lubrification et étanchéité</td><td>Fuite d'huile</td><td>7</td><td>6</td><td>4 → <strong>5</strong></td><td>168 → <span class="pill pill-hot">210</span></td><td>Contrôle visuel ; alerte sur dérive</td></tr>
+<tr><td>Structure et accouplement</td><td>Fatigue structurelle</td><td>8</td><td>3</td><td>6</td><td>144</td><td>Inspection périodique</td></tr>
+<tr><td>Moteur et roulements</td><td>Échauffement, usure des roulements</td><td>7</td><td>4</td><td>5</td><td>140</td><td>Suivi de la température</td></tr>
+<tr><td>Bras et articulation</td><td>Choc ou collision</td><td>9</td><td>3</td><td>3</td><td>81</td><td>Butées ; détection de pics</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Seuils : C ≥ 200 critique (action immédiate), 120 ≤ C &lt; 200 à surveiller, C &lt; 120 acceptable. La détectabilité de la fuite d'huile passe de 4 à 5 après l'étude : le détecteur ne retrouve le début de la fuite que pour des réglages stricts, la fuite devient donc un mode à surveiller en continu.</p></div>
+
+<h4 class="proj-sub">Discussion : réponses aux questions de recherche</h4>
+<div class="card"><ul class="app-list">
+ <li><strong>Q1 — Indicateurs.</strong> Les accélérations séparent très bien les états, mais de la même façon pour l'articulation 3 et le témoin : elles reflètent une dérive commune. Le courant de l'articulation 3 est plus spécifique. Le saut simultané de l'accélération et du courant à basse vitesse au début de la fuite est le signal le plus net propre à l'articulation 3.</li>
+ <li><strong>Q2 — Détection.</strong> Avec des réglages stricts, le détecteur signale le début de la fuite à quelques heures de la limite du README, sans fausse alerte. Le résultat dépend toutefois des réglages et de la graine.</li>
+ <li><strong>Q3 — Spécificité.</strong> Le témoin ne reste pas stable pour les accélérations, ce qui limite sa valeur de contrôle ; il reste stable pour le courant. Le contraste des exactitudes (0,89–0,97 contre 0,62–0,66) et le saut du 19 janvier sont les meilleurs arguments en faveur d'un changement propre à l'articulation 3.</li>
+ <li><strong>Q4 — Stratégie.</strong> Les données soutiennent une maintenance conditionnelle fondée sur le courant de l'articulation 3 à basse vitesse, son accélération rapportée au témoin, et la température (pour écarter les relevés hors régime thermique établi). L'alarme doit exiger plusieurs alertes consécutives.</li>
+</ul></div>
+
+<div class="projet-grid" style="margin-top:20px">
+ <div class="card"><h3 class="card-title"><span class="ico ico-m">!</span>Limites assumées</h3><ul class="app-list">
+  <li>Un seul robot : les résultats ne se généralisent pas à une flotte.</li>
+  <li>États définis par des événements de l'essai, non par des niveaux d'usure mesurés.</li>
+  <li>Témoin imparfait : ses accélérations dérivent aussi, et il réagit au refroidissement du 9 janvier.</li>
+  <li>Chaîne d'acquisition modifiée au début de l'essai (10 240 Hz puis 25 600 Hz).</li>
+  <li>Mois non analysés : novembre, décembre, février, mai, juin, août et septembre.</li>
+  <li>Réglages du détecteur (centile, règle d'alarme, fraction d'apprentissage) choisis par le groupe.</li>
+ </ul></div>
+ <div class="card"><h3 class="card-title"><span class="ico ico-g">→</span>Perspectives</h3><ul class="app-list">
+  <li>Analyser les mois manquants, notamment de novembre à février, pour suivre l'écart entre état sain et fuite.</li>
+  <li>Exclure des analyses les relevés des heures qui suivent un refroidissement.</li>
+  <li>Répéter l'entraînement sur plusieurs graines et rapporter des intervalles de confiance.</li>
+  <li>Tester un auto-encodeur comme détecteur alternatif.</li>
+  <li>Confronter les résultats à un second robot ou à un second jeu de données.</li>
+ </ul></div>
+</div>
+
+<h4 class="proj-sub">Pronostic et PHM (Prognostics and Health Management)</h4>
+<div class="card"><ul class="app-list">
+ <li><strong>Définition.</strong> Le pronostic estime la durée de vie résiduelle (RUL) : le temps restant avant qu'un indicateur de santé atteigne son seuil de défaillance.</li>
+ <li><strong>Modèle physique.</strong> Décrit l'usure (réducteur, frottement, fuite d'huile) par des lois de dégradation. Il demande des paramètres mécaniques du robot, que le rapport ne fournit pas.</li>
+ <li><strong>Modèle data-driven.</strong> Ajuste un modèle de dégradation sur un indicateur de santé, mis à jour à chaque mesure. Exemple des turbines éoliennes : h(t) = φ + θ·exp(β·t + ε).</li>
+ <li><strong>Cas du KR16.</strong> L'essai s'est arrêté par des chocs provoqués, sans panne naturelle : aucune RUL n'est vérifiable (rapport, §4.7.4). Les indicateurs de dérive (courant de l'articulation 3 à basse vitesse, accélération rapportée au témoin) pourraient alimenter un tel modèle si un essai allait jusqu'à la défaillance.</li>
+</ul></div>
+
+<div class="fig-grid"><figure class="card fig-card fig-wide"><img src="assets/pronostic_rul_kaggle.png" alt="Pronostic PHM sur le dataset synthétique"><figcaption>Pronostic PHM (MATLAB) sur la machine AST-1041 : indice de santé EWMA, modèle de dégradation exponentiel ajusté sur les 70 % premiers jours, seuil HI = 1. La pente ajustée est quasi nulle : aucune tendance de dégradation exploitable, la RUL n'est donc pas estimable. Données synthétiques.</figcaption></figure></div>
+
+<h4 class="proj-sub">Management de l'énergie (ISO 50001)</h4>
+<div class="card"><ul class="app-list">
+ <li><strong>Principe.</strong> La norme ISO 50001 applique la boucle planifier – réaliser – vérifier – agir à la performance énergétique : une base de référence, des indicateurs de performance énergétique (IPE), puis un suivi.</li>
+ <li><strong>Indicateur candidat.</strong> Le courant de l'articulation 3 à basse vitesse passe de 0,540 A à 0,691 A pendant la fuite d'huile (médianes). Cette hausse traduit des frottements supplémentaires, donc une consommation supplémentaire : un IPE pertinent pour détecter une dérive.</li>
+ <li><strong>Limite.</strong> Le KR16 ne mesure pas la puissance électrique, seulement le courant d'une phase : l'IPE en kWh ne peut pas être calculé directement.</li>
+</ul></div>
+
+<div class="card" style="margin-top:20px"><h3 class="card-title"><span class="ico ico-g">✓</span>Conclusion</h3><p class="note">Sur six mois d'un essai d'usure accélérée, l'étude retient une maintenance conditionnelle à trois suivis : le <strong>courant de l'articulation 3 à basse vitesse</strong>, son <strong>accélération efficace rapportée au témoin</strong>, et la <strong>température</strong>, qui ne sert qu'à écarter les relevés hors régime thermique établi. Ces recommandations reposent sur un seul robot et doivent être confirmées sur d'autres exemplaires.</p><p class="note" style="margin-top:12px"><strong>Tendances émergentes.</strong> Jumeau numérique de l'articulation 3 : coupler les indicateurs de dérive du courant et de l'accélération à un modèle de simulation, pour tester des scénarios de dégradation sans attendre une panne réelle.</p></div>
+<h4 class="proj-sub">Simulation 3D du bras KR16 (démonstration)</h4>
+<div class="fig-grid"><figure class="card fig-card fig-wide"><img src="assets/animation_kr16_3d.gif" alt="Animation 3D du bras KUKA KR16"><figcaption>Animation schématique du bras : le segment 3 est coloré selon la température de l'articulation 3 (bleu = froid, rouge = chaud). Données de démonstration et cotes provisoires : à remplacer par les mesures et les dimensions de la fiche KUKA KR16 avant toute interprétation.</figcaption></figure></div>
+
+<div class="card" style="margin-top:20px"><h3 class="card-title"><span class="ico ico-m">≡</span>Annexes : glossaire, références et crédits</h3>
+<h4 class="proj-sub">Glossaire</h4>
+<div class="table-wrap"><table class="data-table" style="min-width:520px"><thead><tr><th>Terme</th><th>Définition</th></tr></thead><tbody>
+<tr><td>AMDEC</td><td>Analyse des modes de défaillance, de leurs effets et de leur criticité (C = G × O × D)</td></tr>
+<tr><td>AIC</td><td>Critère d'information d'Akaike : compare des modèles, le plus faible est préféré</td></tr>
+<tr><td>Censure</td><td>Durée connue seulement en partie : l'unité n'a pas encore défailli à la fin de l'observation</td></tr>
+<tr><td>EWMA</td><td>Moyenne mobile exponentiellement pondérée, utilisée pour lisser l'indicateur de santé</td></tr>
+<tr><td>FMDS</td><td>Fiabilité, maintenabilité, disponibilité, sécurité</td></tr>
+<tr><td>HI</td><td>Indicateur de santé (health indicator)</td></tr>
+<tr><td>IPE</td><td>Indicateur de performance énergétique (ISO 50001)</td></tr>
+<tr><td>Kaplan-Meier (KM)</td><td>Estimateur non paramétrique de la fiabilité R(t), gérant la censure</td></tr>
+<tr><td>MCO / MV</td><td>Moindres carrés ordinaires / maximum de vraisemblance, deux méthodes d'estimation des paramètres de Weibull</td></tr>
+<tr><td>MTBF / MTTR</td><td>Temps moyen de bon fonctionnement / temps moyen de réparation</td></tr>
+<tr><td>PHM</td><td>Gestion de la santé et pronostic (Prognostics and Health Management)</td></tr>
+<tr><td>RUL</td><td>Durée de vie résiduelle (remaining useful life)</td></tr>
+</tbody></table></div>
+
+<h4 class="proj-sub">Références (style IEEE)</h4>
+<p class="note" style="margin:6px 0">[1] NF EN 13306, <em>Maintenance – Terminologie de la maintenance</em>, AFNOR.</p>
+<p class="note" style="margin:6px 0">[2] ISO 17359, <em>Surveillance et diagnostic d'état des machines – Lignes directrices générales</em>.</p>
+<p class="note" style="margin:6px 0">[3] IEC 60812, <em>Failure modes and effects analysis (FMEA and FMECA)</em>.</p>
+<p class="note" style="margin:6px 0">[4] ISO 50001, <em>Systèmes de management de l'énergie – Exigences et recommandations de mise en œuvre</em>.</p>
+<p class="note" style="margin:6px 0">[5] J. Moore and D. Sawyer, « High-Frequency Sensor Signals from a One-Year Long Accelerated Wear Test of a KUKA KR16 Industrial Robotic Arm, » jeu de données, University of Sheffield (ORDA), 2025.</p>
+<p class="note" style="margin:6px 0">[6] J. Moore and D. Sawyer, « Equipment Health Monitoring for Industrial Robotic Arms, » in <em>Proc. IEEE CASE</em>, Bari, Italie, 2024, pp. 1853–1860, doi: 10.1109/CASE59546.2024.10711629.</p>
+<p class="note" style="margin:6px 0">[7] A. K. S. Jardine, D. Lin and D. Banjevic, « A review on machinery diagnostics and prognostics implemented on a condition-based maintenance, » <em>Mech. Syst. Signal Process.</em>, vol. 20, no. 7, pp. 1483–1510, 2006.</p>
+<p class="note" style="margin:6px 0">[8] Y. Lei et al., « Machinery health prognostics: a systematic review from data acquisition to RUL prediction, » <em>Mech. Syst. Signal Process.</em>, vol. 104, pp. 799–834, 2018.</p>
+<p class="note" style="margin:6px 0">[9] R. B. Randall and J. Antoni, « Rolling element bearing diagnostics—a tutorial, » <em>Mech. Syst. Signal Process.</em>, vol. 25, no. 2, pp. 485–520, 2011.</p>
+<p class="note" style="margin:6px 0">[10] W. Weibull, « A statistical distribution function of wide applicability, » <em>J. Appl. Mech.</em>, vol. 18, pp. 293–297, 1951.</p>
+<p class="note" style="margin:6px 0">[11] E. L. Kaplan and P. Meier, « Nonparametric estimation from incomplete observations, » <em>J. Amer. Statist. Assoc.</em>, vol. 53, no. 282, pp. 457–481, 1958.</p>
+<p class="note" style="margin:6px 0">[12] W. Q. Meeker and L. A. Escobar, <em>Statistical Methods for Reliability Data</em>. New York: Wiley, 1998.</p>
+<p class="note" style="margin:6px 0">[13] F. Pedregosa et al., « Scikit-learn: machine learning in Python, » <em>J. Mach. Learn. Res.</em>, vol. 12, pp. 2825–2830, 2011.</p>
+<p class="note" style="margin:6px 0">[14] P. Virtanen et al., « SciPy 1.0: fundamental algorithms for scientific computing in Python, » <em>Nat. Methods</em>, vol. 17, pp. 261–272, 2020.</p>
+<p class="note" style="margin:6px 0">[15] F. Ben Hmida, <em>Estimation des indices FMDS</em>, support de cours, ENSIT, 2025.</p>
+<p class="note" style="margin:6px 0">[16] sdeogade, <em>Sparse Industrial Machine Time-Series Dataset</em> (fichier synthetic_industrial_machine_data.csv), Kaggle. Jeu de données synthétique.</p>
+
+<h4 class="proj-sub">Liens utiles et crédits</h4>
+<ul class="app-list">
+ <li>Jeu de données de fiabilité roulements (MFPT) : mfpt.org, « fault-data-sets ».</li>
+ <li>Exemple MathWorks « Rolling Element Bearing Fault Diagnosis » : analyse d'enveloppe et kurtogramme (référence [9]).</li>
+ <li>Jeu de données synthétique : kaggle.com, dataset « sdeogade / sparse-industrial-machine-time-series-dataset ».</li>
+ <li>Crédits : figures de la partie KR16 tirées du rapport de l'équipe ; figures synthétiques produites par l'équipe à partir des jeux de données ci-dessus.</li>
+</ul>
+</div>
+</div><div class="proj-panel" id="panel-b3"><div class="proj-head"><div style="display:flex"><img class="avatar" src="assets/mohammed_issoui.png" alt="Mohammed Issoui"><img class="avatar" src="assets/hamadi_zeidi.jpg" alt="Hamadi Zeidi"></div><div><h3 class="grad-text">KUKA LWR4+ — analyse des collisions sous charge dynamique</h3><p>Mohammed Issoui &amp; Hamadi Zeidi</p></div></div>
+<div class="projet-grid"><div class="card"><h3 class="card-title"><span class="ico ico-g">i</span>Fiche du projet</h3><table class="info-table"><tr><th>Robot</th><td>KUKA LWR4+</td></tr><tr><th>Articulations</th><td>Joints 1, 2 et 3</td></tr><tr><th>Données</th><td>Signaux cls, ctc et fre — 2 000 extraits par classe, fréquence 1 000 Hz</td></tr><tr><th>Objectif</th><td>Distinguer une collision accidentelle, un contact intentionnel et le mode libre à partir des signaux du robot.</td></tr><tr><th>Outils</th><td>Python, pandas, NumPy, scikit-learn, Streamlit</td></tr></table></div>
+<div class="card"><h3 class="card-title"><span class="ico ico-m">⚙</span>Chaîne de traitement</h3><ol class="pipeline"><li><span class="pipe-num">1</span><div><strong>Préparation des signaux</strong><p>Lecture des données des trois classes pour chaque articulation et constitution des extraits d’analyse.</p></div></li><li><span class="pipe-num">2</span><div><strong>Extraction de critères</strong><p>Calcul du RMS, du maximum de crête, du facteur de crête, de la kurtosis, de l’écart-type et de l’énergie. Une seconde variante analyse le signal après 0,256 s.</p></div></li><li><span class="pipe-num">3</span><div><strong>Classification et diagnostic</strong><p>Comparaison d’un arbre de décision, d’un SVM normalisé et d’une forêt aléatoire, avec rapport de classification et matrice de confusion.</p></div></li><li><span class="pipe-num">4</span><div><strong>Exploitation maintenance</strong><p>Présentation des indicateurs, comparaison entre articulations, analyse AMDEC et démonstration d’un flux GMAO simulé.</p></div></li></ol></div></div>
+<h4 class="proj-sub">Contributions du binôme</h4><div class="card contrib"><ul class="app-list"><li><strong>En binôme</strong> : préparation des signaux et calcul des indicateurs statistiques.</li><li><strong>En binôme</strong> : comparaison des classifieurs, visualisation des résultats et développement de la plateforme Streamlit.</li><li><strong>En binôme</strong> : étude des articulations, AMDEC et proposition d’un scénario de suivi maintenance.</li></ul><p class="note">Les tâches sont présentées collectivement ; vous pouvez préciser la répartition individuelle selon votre contribution réelle.</p></div><h4 class="proj-sub">CV du binôme</h4><div class="card"><p>Consultez les CV des deux membres :</p><p><a class="btn btn-green" href="assets/CV_Mohamed_Issaoui.pdf" target="_blank" rel="noopener">CV — Mohamed Issaoui</a> <a class="btn btn-green" href="assets/CV_Hamadi_Zeidi.pdf" target="_blank" rel="noopener">CV — Hamadi Zeidi</a></p></div>
+<h4 class="proj-sub">Résultats de validation</h4><div class="kpi-grid" style="margin-top:16px"><div class="kpi kpi-g"><span class="kpi-num">89,8 %</span><span class="kpi-label">Meilleure accuracy 3 classes — joint 2</span></div><div class="kpi kpi-m"><span class="kpi-num">92,8 %</span><span class="kpi-label">Collisions détectées — joint 2, binaire</span></div><div class="kpi kpi-g"><span class="kpi-num">1,0 %</span><span class="kpi-label">Fausses alarmes — joint 2, binaire</span></div></div>
+<div class="card" style="margin-top:18px"><h3 class="card-title"><span class="ico ico-g">✓</span>Comparaison par articulation</h3><div class="table-wrap"><table class="data-table"><thead><tr><th>Articulation</th><th>Accuracy 3 classes</th><th>Collision cls détectée (3 classes)</th><th>Collision détectée (binaire)</th><th>Fausses alarmes (binaire)</th></tr></thead><tbody><tr><td>Joint 1</td><td>86,8 %</td><td>87,0 %</td><td>85,4 %</td><td>1,6 %</td></tr><tr><td>Joint 2</td><td><span class="pill pill-g">89,8 %</span></td><td><span class="pill pill-g">93,7 %</span></td><td><span class="pill pill-g">92,8 %</span></td><td><span class="pill pill-g">1,0 %</span></td></tr><tr><td>Joint 3</td><td>82,5 %</td><td>83,1 %</td><td>80,4 %</td><td>3,4 %</td></tr></tbody></table></div><p class="note" style="margin-top:14px">Validation croisée stratifiée à 5 plis avec Random Forest, sur 2 000 extraits par classe et par articulation. Le résultat binaire oppose la collision accidentelle (cls) aux deux autres classes ; le modèle binaire utilise une pondération de classe. Le joint 2 obtient les meilleurs scores dans cette expérience.</p></div>
+<div class="fig-grid" style="margin-top:24px"><figure class="card fig-card fig-wide"><img src="assets/kuka_validation_croisee.png" alt="Validation croisée par articulation"><figcaption>Résumé visuel de la validation croisée à 5 plis et des indicateurs binaires de collision.</figcaption></figure><figure class="card fig-card"><img src="assets/kuka_matrice_confusion.png" alt="Matrice de confusion"><figcaption>La matrice de confusion détaille les confusions entre collision accidentelle, contact intentionnel et mode libre.</figcaption></figure><figure class="card fig-card"><img src="assets/kuka_importance_criteres.png" alt="Importance des critères"><figcaption>Importance des critères statistiques dans la classification.</figcaption></figure><figure class="card fig-card"><img src="assets/kuka_cls_signaux.png" alt="Signal de collision accidentelle"><figcaption>Collision accidentelle (cls) : variation du couple autour de l’événement repéré à 0,256 s.</figcaption></figure><figure class="card fig-card"><img src="assets/kuka_ctc_signaux.png" alt="Signal de contact intentionnel"><figcaption>Contact intentionnel (ctc) : évolution progressive des signaux après l’événement.</figcaption></figure><figure class="card fig-card"><img src="assets/kuka_fre_signaux.png" alt="Signal en mode libre"><figcaption>Mode libre (fre) : signaux observés sans collision accidentelle.</figcaption></figure><figure class="card fig-card fig-wide"><img src="assets/kuka_couple_moyen.png" alt="Couple absolu moyen par classe"><figcaption>Le couple moyen aide à visualiser les différences entre classes ; les profils du contact intentionnel et de la collision évoluent différemment.</figcaption></figure><figure class="card fig-card"><img src="assets/kuka_plateforme_accueil.png" alt="Accueil de la plateforme KUKA"><figcaption>Page d’accueil de la plateforme développée avec Streamlit.</figcaption></figure><figure class="card fig-card"><img src="assets/kuka_plateforme_modeles.png" alt="Interface des modèles KUKA"><figcaption>Interface d’évaluation des modèles et affichage de la matrice de confusion.</figcaption></figure></div>
+<div class="card" style="margin-top:24px"><h3 class="card-title"><span class="ico ico-m">!</span>Priorités de maintenance — AMDEC</h3><figure class="fig-card"><img src="assets/kuka_amdec.png" alt="Classement des risques AMDEC"><figcaption>Le risque de non-transférabilité du modèle entre articulations arrive en tête (NPR 140), suivi de la détection tardive ou manquée d’une collision (NPR 120).</figcaption></figure><p class="note">Ces valeurs sont celles de l’AMDEC du projet. Elles servent à prioriser les vérifications ; elles ne constituent pas une mesure statistique du taux réel de panne.</p></div>
+<div class="card" style="margin-top:24px"><h3 class="card-title"><span class="ico ico-g">↻</span>De la détection à la traçabilité GMAO</h3><figure class="fig-card"><img src="assets/kuka_flux_gmao.png" alt="Flux proposé pour le suivi GMAO"><figcaption>Flux proposé : détection, alerte, ordre de travail, inspection, décision et traçabilité.</figcaption></figure><p class="note">Le projet ne contient pas d’historique réel de maintenance : le flux GMAO et les ordres de travail sont une démonstration simulée.</p><figure class="fig-card" style="margin-top:16px"><img src="assets/kuka_ordre_travail.png" alt="Exemple d’ordre de travail simulé"><figcaption>Exemple d’ordre de travail généré pour une collision détectée.</figcaption></figure></div>
+<h4 class="proj-sub">Interprétation, conclusion et maintenance préventive</h4>
+<div class="projet-grid"><div class="card"><h3 class="card-title"><span class="ico ico-g">✓</span>Ce que montrent les résultats</h3><ul class="app-list"><li>La meilleure performance observée est au <strong>joint 2</strong> : accuracy 3 classes de 89,8 %.</li><li>Pour l’essai binaire collision / autres états au joint 2, le rappel de collision est de <strong>92,8 %</strong> avec <strong>1,0 %</strong> de fausses alarmes selon la validation croisée du projet.</li><li>Le joint 3 obtient des résultats plus faibles (82,5 % d’accuracy et 80,4 % de collisions détectées en binaire) : un modèle validé sur une articulation ne doit donc pas être supposé fiable sur toutes les autres.</li><li>Les signaux de couple et les critères statistiques aident à repérer des changements associés aux classes, mais une classification correcte n’identifie pas à elle seule la cause mécanique.</li></ul></div>
+<div class="card"><h3 class="card-title"><span class="ico ico-m">⚙</span>Comment l’utiliser en maintenance préventive</h3><ol class="pipeline"><li><span class="pipe-num">1</span><div><strong>Établir une référence par articulation</strong><p>Enregistrer les niveaux habituels de RMS, crête, kurtosis et énergie dans des conditions de charge et de mouvement documentées.</p></div></li><li><span class="pipe-num">2</span><div><strong>Surveiller les écarts et répétitions</strong><p>Créer une alerte lorsqu’une collision est détectée ou qu’un indicateur s’écarte durablement de la référence ; conserver l’heure, le joint, la classe et le niveau de confiance.</p></div></li><li><span class="pipe-num">3</span><div><strong>Inspecter avant remise en service</strong><p>Selon la procédure de sécurité du site, examiner alignement, jeux, fixations et vibrations ; faire valider la remise en service par une personne qualifiée.</p></div></li><li><span class="pipe-num">4</span><div><strong>Apprendre de l’historique</strong><p>Relier alertes, inspections, pièces changées et arrêts réels dans la GMAO afin d’ajuster les seuils et les plans d’inspection.</p></div></li></ol></div></div>
+<div class="card" style="margin-top:20px"><h3 class="card-title"><span class="ico ico-m">!</span>Limites à garder en tête</h3><ul class="app-list"><li>Les scores sont issus d’une <strong>validation croisée aléatoire à 5 plis</strong> sur les extraits disponibles. Ce n’est pas encore un essai en temps réel sur un robot en production.</li><li>Les jeux CSV exploités fournissent les classes et les articulations, mais pas d’historique réel de pannes, d’inspections ou de réparations ; la GMAO présentée est donc simulée.</li><li>Les fichiers et le code consultés ne portent pas de champ explicite décrivant la masse transportée. Il faut documenter et tester plusieurs charges dynamiques avant de conclure que les performances sont robustes à la charge.</li><li>Le scénario « après 0,256 s » suppose que l’instant de l’événement est déjà connu. Une application réelle doit détecter cet instant automatiquement et mesurer le délai d’alerte.</li><li>Le projet ne calcule pas encore de durée de vie restante (RUL), de probabilité de panne calibrée ni d’intervalle préventif validé par l’historique terrain.</li></ul></div>
+<div class="card" style="margin-top:20px"><h3 class="card-title"><span class="ico ico-g">↗</span>Améliorations prioritaires</h3><div class="table-wrap"><table class="data-table"><thead><tr><th>Priorité</th><th>Amélioration</th><th>Résultat attendu</th></tr></thead><tbody><tr><td>1</td><td>Tester sur des séquences séparées dans le temps et sur un joint laissé entièrement hors entraînement.</td><td>Mesurer la généralisation réelle et réduire le risque de fuite entre extraits proches.</td></tr><tr><td>2</td><td>Constituer des essais annotés par articulation, vitesse, trajectoire et masse de charge, avec davantage de conditions normales et anormales.</td><td>Vérifier la robustesse du diagnostic sous charges dynamiques différentes.</td></tr><tr><td>3</td><td>Connecter le classifieur à un flux de données en temps réel, ajouter détection automatique d’événement, seuil de confiance et journalisation.</td><td>Évaluer délai, stabilité et fausses alertes avant usage opérationnel.</td></tr><tr><td>4</td><td>Relier les alertes aux ordres de travail et aux comptes rendus d’inspection réels.</td><td>Construire progressivement un plan préventif fondé sur les défaillances observées ; étudier le RUL seulement avec des historiques adaptés.</td></tr></tbody></table></div></div>
+<div class="card" style="margin-top:24px"><h3 class="card-title"><span class="ico ico-g">▶</span>Vidéo — plateforme web pour ce projet</h3><video controls preload="metadata" style="width:100%;max-height:620px;border-radius:12px;background:#111" src="assets/platforme-web.mp4">Votre navigateur ne prend pas en charge la vidéo.</video></div>
+<div class="card" style="margin-top:24px"><h3 class="card-title"><span class="ico ico-m">PDF</span>Rapport du projet</h3><p>Consulter ou télécharger le rapport complet de l’étude KUKA.</p><p><a class="btn btn-green" href="assets/Rapport_KUKA.pdf" target="_blank" rel="noopener">Ouvrir le rapport PDF</a></p><iframe title="Rapport du projet KUKA" src="assets/Rapport_KUKA.pdf" style="width:100%;height:720px;border:1px solid #e2e8e8;border-radius:12px"></iframe></div></div></div>
+</section>
+
+<footer class="footer"><div class="footer-inner"><div><a class="logo"><span class="logo-dot"></span>Portfolio <span class="logo-mauve">KUKA</span></a><p>Portfolio d'équipe (6 étudiants) — Maintenance et qualité prédictive, ENSIT 3 GE AII</p></div>
+<div class="footer-binomes"><p>Binôme 1 : Souhaieb El Amri &amp; Salsabil Khadhroui</p><p>Binôme 2 : Hadhemi Toiaiti &amp; Rym Manoubi</p><p>Binôme 3 : Mohammed Issoui &amp; Hamadi Zeidi</p></div></div></footer>
+<script src="main.js"></script></body></html>
